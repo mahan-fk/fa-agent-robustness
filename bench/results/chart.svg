@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect x="0" y="0" width="760" height="520" fill="#ffffff" rx="1" />
+<text x="380" y="24" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Persian script variation: token tax and task degradation</text>
+<text x="380" y="40" font-family="sans-serif" font-size="10" fill="#64748b" text-anchor="middle">tax = tokens(perturbed) / tokens(clean); every number from bun run bench over committed fixtures</text>
+<text x="64" y="64" font-family="sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold">Token tax by perturbation and tokenizer (sentence corpus)</text>
+<line x1="64" y1="244" x2="748" y2="244" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="247" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.00</text>
+<line x1="64" y1="204" x2="748" y2="204" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="207" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.69</text>
+<line x1="64" y1="164" x2="748" y2="164" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="167" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">1.38</text>
+<line x1="64" y1="124" x2="748" y2="124" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="127" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">2.06</text>
+<line x1="64" y1="84" x2="748" y2="84" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="87" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">2.75</text>
+<line x1="64" y1="185.8181818181818" x2="748" y2="185.8181818181818" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3" />
+<text x="748" y="181.8181818181818" font-family="sans-serif" font-size="8" fill="#64748b" text-anchor="end">baseline 1.00</text>
+<rect x="77.75" y="186.84040995607614" width="26" height="57.15959004392387" fill="#2563eb" rx="1" />
+<rect x="109.75" y="186.72998643147898" width="26" height="57.27001356852103" fill="#dc2626" rx="1" />
+<text x="90.75" y="183.84040995607614" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">0.98</text>
+<text x="122.75" y="183.72998643147898" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">0.98</text>
+<text x="106.75" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">zwnj-rem</text>
+<rect x="163.25" y="185.0515107147611" width="26" height="58.948489285238914" fill="#2563eb" rx="1" />
+<rect x="195.25" y="185.42740841248303" width="26" height="58.57259158751696" fill="#dc2626" rx="1" />
+<text x="176.25" y="182.0515107147611" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">1.01</text>
+<text x="208.25" y="182.42740841248303" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">1.01</text>
+<text x="192.25" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">zwnj-ins</text>
+<rect x="248.75" y="185.8181818181818" width="26" height="58.18181818181819" fill="#2563eb" rx="1" />
+<rect x="280.75" y="185.8181818181818" width="26" height="58.18181818181819" fill="#dc2626" rx="1" />
+<text x="261.75" y="182.8181818181818" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">1.00</text>
+<text x="293.75" y="182.8181818181818" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">1.00</text>
+<text x="277.75" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">yeh</text>
+<rect x="334.25" y="185.8181818181818" width="26" height="58.18181818181819" fill="#2563eb" rx="1" />
+<rect x="366.25" y="185.8181818181818" width="26" height="58.18181818181819" fill="#dc2626" rx="1" />
+<text x="347.25" y="182.8181818181818" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">1.00</text>
+<text x="379.25" y="182.8181818181818" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">1.00</text>
+<text x="363.25" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">kaf</text>
+<rect x="419.75" y="184.96632503660322" width="26" height="59.03367496339678" fill="#2563eb" rx="1" />
+<rect x="451.75" y="185.8181818181818" width="26" height="58.18181818181819" fill="#dc2626" rx="1" />
+<text x="432.75" y="181.96632503660322" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">1.01</text>
+<text x="464.75" y="182.8181818181818" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">1.00</text>
+<text x="448.75" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">dig-fa-ar</text>
+<rect x="505.25" y="189.3959803008119" width="26" height="54.60401969918807" fill="#2563eb" rx="1" />
+<rect x="537.25" y="192.11397557666214" width="26" height="51.88602442333785" fill="#dc2626" rx="1" />
+<text x="518.25" y="186.3959803008119" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">0.94</text>
+<text x="550.25" y="189.11397557666214" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">0.89</text>
+<text x="534.25" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">dig-lat</text>
+<rect x="590.75" y="114.26221216557968" width="26" height="129.73778783442032" fill="#2563eb" rx="1" />
+<rect x="622.75" y="139.14246947082768" width="26" height="104.85753052917232" fill="#dc2626" rx="1" />
+<text x="603.75" y="111.26221216557968" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">2.23</text>
+<text x="635.75" y="136.14246947082768" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">1.80</text>
+<text x="619.75" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">bidi</text>
+<rect x="676.25" y="103.27325968321577" width="26" height="140.72674031678423" fill="#2563eb" rx="1" />
+<rect x="708.25" y="97.59023066485753" width="26" height="146.40976933514247" fill="#dc2626" rx="1" />
+<text x="689.25" y="100.27325968321577" font-family="sans-serif" font-size="8" fill="#2563eb" text-anchor="middle">2.42</text>
+<text x="721.25" y="94.59023066485753" font-family="sans-serif" font-size="8" fill="#dc2626" text-anchor="middle">2.52</text>
+<text x="705.25" y="258" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">tatweel</text>
+<rect x="64" y="262" width="10" height="10" fill="#2563eb" rx="1" />
+<text x="78" y="271" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="start">o200k_base</text>
+<rect x="164" y="262" width="10" height="10" fill="#dc2626" rx="1" />
+<text x="178" y="271" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="start">cl100k_base</text>
+<text x="64" y="306" font-family="sans-serif" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold">Task degradation before and after normalize (mean over active perturbations)</text>
+<line x1="64" y1="486" x2="748" y2="486" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="489" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.00</text>
+<line x1="64" y1="446" x2="748" y2="446" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="449" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.25</text>
+<line x1="64" y1="406" x2="748" y2="406" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="409" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.50</text>
+<line x1="64" y1="366" x2="748" y2="366" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="369" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.75</text>
+<line x1="64" y1="326" x2="748" y2="326" stroke="#e2e8f0" stroke-width="1" />
+<text x="56" y="329" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">1.00</text>
+<text x="56" y="489" font-family="sans-serif" font-size="9" fill="#64748b" text-anchor="end">0.00</text>
+<rect x="115.5" y="434" width="30" height="52" fill="#94a3b8" rx="1" />
+<rect x="153.5" y="326" width="30" height="160" fill="#059669" rx="1" />
+<text x="130.5" y="431" font-family="sans-serif" font-size="8" fill="#475569" text-anchor="middle">0.33</text>
+<text x="168.5" y="323" font-family="sans-serif" font-size="8" fill="#059669" text-anchor="middle">1.00</text>
+<text x="149.5" y="500" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">toolArg</text>
+<rect x="286.5" y="379.33333333333337" width="30" height="106.66666666666666" fill="#94a3b8" rx="1" />
+<rect x="324.5" y="326" width="30" height="160" fill="#059669" rx="1" />
+<text x="301.5" y="376.33333333333337" font-family="sans-serif" font-size="8" fill="#475569" text-anchor="middle">0.67</text>
+<text x="339.5" y="323" font-family="sans-serif" font-size="8" fill="#059669" text-anchor="middle">1.00</text>
+<text x="320.5" y="500" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">structured</text>
+<rect x="457.5" y="390" width="30" height="96.00000000000001" fill="#94a3b8" rx="1" />
+<rect x="495.5" y="326" width="30" height="160" fill="#059669" rx="1" />
+<text x="472.5" y="387" font-family="sans-serif" font-size="8" fill="#475569" text-anchor="middle">0.60</text>
+<text x="510.5" y="323" font-family="sans-serif" font-size="8" fill="#059669" text-anchor="middle">1.00</text>
+<text x="491.5" y="500" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">pii</text>
+<rect x="628.5" y="394" width="30" height="92" fill="#94a3b8" rx="1" />
+<rect x="666.5" y="326" width="30" height="160" fill="#059669" rx="1" />
+<text x="643.5" y="391" font-family="sans-serif" font-size="8" fill="#475569" text-anchor="middle">0.57</text>
+<text x="681.5" y="323" font-family="sans-serif" font-size="8" fill="#059669" text-anchor="middle">1.00</text>
+<text x="662.5" y="500" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="middle">hit@3</text>
+<rect x="64" y="506" width="10" height="10" fill="#94a3b8" rx="1" />
+<text x="78" y="515" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="start">before normalize</text>
+<rect x="184" y="506" width="10" height="10" fill="#059669" rx="1" />
+<text x="198" y="515" font-family="sans-serif" font-size="9" fill="#334155" text-anchor="start">after normalize</text>
+</svg>

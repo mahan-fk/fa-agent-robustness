@@ -1,0 +1,278 @@
+{
+  "env": {
+    "bunVersion": "1.3.14",
+    "platform": "linux"
+  },
+  "tokenTax": {
+    "o200k_base": {
+      "text": {
+        "zwnj-remove": 0.9824304538799414,
+        "zwnj-insert": 1.0131771595900438,
+        "yeh-arabic-to-persian": 1,
+        "kaf-arabic-to-persian": 1,
+        "digits-persian-to-arabic-indic": 1.0146412884333822,
+        "digits-to-latin": 0.9385065885797951,
+        "bidi-insert": 2.2298682284040994,
+        "tatweel-insert": 2.4187408491947293
+      },
+      "schema": {
+        "zwnj-remove": 0.975,
+        "zwnj-insert": 1.0166666666666666,
+        "yeh-arabic-to-persian": 1,
+        "kaf-arabic-to-persian": 1,
+        "digits-persian-to-arabic-indic": 1.0166666666666666,
+        "digits-to-latin": 0.9833333333333333,
+        "bidi-insert": 1.675,
+        "tatweel-insert": 1.7666666666666666
+      },
+      "agentTurns": {
+        "zwnj-remove": 0.9922879177377892,
+        "zwnj-insert": 1.0025706940874035,
+        "yeh-arabic-to-persian": 1,
+        "kaf-arabic-to-persian": 1,
+        "digits-persian-to-arabic-indic": 1.0102827763496145,
+        "digits-to-latin": 0.9717223650385605,
+        "bidi-insert": 1.5681233933161953,
+        "tatweel-insert": 1.634961439588689
+      }
+    },
+    "cl100k_base": {
+      "text": {
+        "zwnj-remove": 0.9843283582089553,
+        "zwnj-insert": 1.0067164179104477,
+        "yeh-arabic-to-persian": 1,
+        "kaf-arabic-to-persian": 1,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 0.8917910447761194,
+        "bidi-insert": 1.8022388059701493,
+        "tatweel-insert": 2.5164179104477613
+      },
+      "schema": {
+        "zwnj-remove": 0.978021978021978,
+        "zwnj-insert": 1.0164835164835164,
+        "yeh-arabic-to-persian": 1,
+        "kaf-arabic-to-persian": 1,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 0.9340659340659341,
+        "bidi-insert": 1.554945054945055,
+        "tatweel-insert": 2.032967032967033
+      },
+      "agentTurns": {
+        "zwnj-remove": 0.9946808510638298,
+        "zwnj-insert": 1.00177304964539,
+        "yeh-arabic-to-persian": 1,
+        "kaf-arabic-to-persian": 1,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 0.925531914893617,
+        "bidi-insert": 1.4946808510638299,
+        "tatweel-insert": 1.9024822695035462
+      }
+    }
+  },
+  "tokenTaxMedian": {
+    "o200k_base": {
+      "zwnj-remove": 0.9824304538799414,
+      "zwnj-insert": 1.0131771595900438,
+      "yeh-arabic-to-persian": 1,
+      "kaf-arabic-to-persian": 1,
+      "digits-persian-to-arabic-indic": 1.0146412884333822,
+      "digits-to-latin": 0.9717223650385605,
+      "bidi-insert": 1.675,
+      "tatweel-insert": 1.7666666666666666
+    },
+    "cl100k_base": {
+      "zwnj-remove": 0.9843283582089553,
+      "zwnj-insert": 1.0067164179104477,
+      "yeh-arabic-to-persian": 1,
+      "kaf-arabic-to-persian": 1,
+      "digits-persian-to-arabic-indic": 1,
+      "digits-to-latin": 0.925531914893617,
+      "bidi-insert": 1.554945054945055,
+      "tatweel-insert": 2.032967032967033
+    }
+  },
+  "tokenTaxOverallMedian": {
+    "o200k_base": 1.0012853470437018,
+    "cl100k_base": 1
+  },
+  "evals": {
+    "toolArgMatch": {
+      "before": {
+        "zwnj-remove": 0.625,
+        "zwnj-insert": null,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 0.5,
+        "digits-to-latin": 0.5,
+        "bidi-insert": 0,
+        "tatweel-insert": 0
+      },
+      "after": {
+        "zwnj-remove": 1,
+        "zwnj-insert": null,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 1,
+        "bidi-insert": 1,
+        "tatweel-insert": 1
+      },
+      "nulls": [
+        {
+          "eval": "toolArgMatch",
+          "perturbation": "zwnj-insert",
+          "reason": "zwnj-insert leaves every toolArgMatch sample unchanged"
+        },
+        {
+          "eval": "toolArgMatch",
+          "perturbation": "yeh-arabic-to-persian",
+          "reason": "yeh-arabic-to-persian leaves every toolArgMatch sample unchanged"
+        },
+        {
+          "eval": "toolArgMatch",
+          "perturbation": "kaf-arabic-to-persian",
+          "reason": "kaf-arabic-to-persian leaves every toolArgMatch sample unchanged"
+        }
+      ]
+    },
+    "structuredOutput": {
+      "before": {
+        "zwnj-remove": 1,
+        "zwnj-insert": 1,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 1,
+        "bidi-insert": 0,
+        "tatweel-insert": 0
+      },
+      "after": {
+        "zwnj-remove": 1,
+        "zwnj-insert": 1,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 1,
+        "bidi-insert": 1,
+        "tatweel-insert": 1
+      },
+      "nulls": [
+        {
+          "eval": "structuredOutput",
+          "perturbation": "yeh-arabic-to-persian",
+          "reason": "yeh-arabic-to-persian leaves every structuredOutput sample unchanged"
+        },
+        {
+          "eval": "structuredOutput",
+          "perturbation": "kaf-arabic-to-persian",
+          "reason": "kaf-arabic-to-persian leaves every structuredOutput sample unchanged"
+        }
+      ]
+    },
+    "piiRecall": {
+      "before": {
+        "zwnj-remove": 1,
+        "zwnj-insert": 1,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 0.2,
+        "digits-to-latin": 0.2,
+        "bidi-insert": 0.2,
+        "tatweel-insert": 1
+      },
+      "after": {
+        "zwnj-remove": 1,
+        "zwnj-insert": 1,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 1,
+        "bidi-insert": 1,
+        "tatweel-insert": 1
+      },
+      "nulls": [
+        {
+          "eval": "piiRecall",
+          "perturbation": "yeh-arabic-to-persian",
+          "reason": "yeh-arabic-to-persian leaves every piiRecall sample unchanged"
+        },
+        {
+          "eval": "piiRecall",
+          "perturbation": "kaf-arabic-to-persian",
+          "reason": "kaf-arabic-to-persian leaves every piiRecall sample unchanged"
+        }
+      ]
+    },
+    "retrievalHitAtK": {
+      "before": {
+        "zwnj-remove": 0.875,
+        "zwnj-insert": null,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 0.875,
+        "digits-to-latin": 0.875,
+        "bidi-insert": 0,
+        "tatweel-insert": 0.25
+      },
+      "after": {
+        "zwnj-remove": 1,
+        "zwnj-insert": null,
+        "yeh-arabic-to-persian": null,
+        "kaf-arabic-to-persian": null,
+        "digits-persian-to-arabic-indic": 1,
+        "digits-to-latin": 1,
+        "bidi-insert": 1,
+        "tatweel-insert": 1
+      },
+      "nulls": [
+        {
+          "eval": "retrievalHitAtK",
+          "perturbation": "zwnj-insert",
+          "reason": "zwnj-insert leaves every retrievalHitAtK sample unchanged"
+        },
+        {
+          "eval": "retrievalHitAtK",
+          "perturbation": "yeh-arabic-to-persian",
+          "reason": "yeh-arabic-to-persian leaves every retrievalHitAtK sample unchanged"
+        },
+        {
+          "eval": "retrievalHitAtK",
+          "perturbation": "kaf-arabic-to-persian",
+          "reason": "kaf-arabic-to-persian leaves every retrievalHitAtK sample unchanged"
+        }
+      ]
+    }
+  },
+  "ablation": {
+    "mapArabicChars": {
+      "toolArgMatch": 0.325,
+      "structuredOutput": 0.6666666666666666,
+      "piiRecall": 0.6000000000000001,
+      "retrievalHitAtK": 0.575
+    },
+    "unifyDigits": {
+      "toolArgMatch": 0.525,
+      "structuredOutput": 0.6666666666666666,
+      "piiRecall": 0.8666666666666667,
+      "retrievalHitAtK": 0.625
+    },
+    "stripBidi": {
+      "toolArgMatch": 0.525,
+      "structuredOutput": 0.8333333333333334,
+      "piiRecall": 0.7333333333333334,
+      "retrievalHitAtK": 0.775
+    },
+    "collapseTatweel": {
+      "toolArgMatch": 0.525,
+      "structuredOutput": 0.8333333333333334,
+      "piiRecall": 0.6000000000000001,
+      "retrievalHitAtK": 0.725
+    },
+    "zwnjCanonical": {
+      "toolArgMatch": 0.4,
+      "structuredOutput": 0.6666666666666666,
+      "piiRecall": 0.6000000000000001,
+      "retrievalHitAtK": 0.6
+    }
+  }
+}
