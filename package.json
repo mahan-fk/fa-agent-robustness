@@ -1,0 +1,39 @@
+{
+  "name": "fa-agent-robustness",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Measured catalogue of what Persian script variation (ZWNJ, digit systems, bidi marks, tatweel, yeh/kaf) does to agent infrastructure: token cost, tool-argument matching, structured output validity, PII recall, and retrieval hit@3",
+  "bin": {
+    "fa-agent-robustness": "./src/cli/index.ts"
+  },
+  "license": "MIT",
+  "keywords": [
+    "persian",
+    "farsi",
+    "tokenizer",
+    "normalization",
+    "agents",
+    "robustness",
+    "evaluation"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "lint": "bunx biome check .",
+    "format": "bunx biome format --write .",
+    "types": "bunx tsc --noEmit",
+    "gate": "bun run scripts/gate.ts",
+    "bench": "bun run bench/bench.ts",
+    "chart": "bun run bench/chart.ts",
+    "cli": "bun src/cli/index.ts"
+  },
+  "dependencies": {
+    "commander": "15.1.0",
+    "js-tiktoken": "1.0.20"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/bun": "1.4.5",
+    "fast-check": "5.0.0",
+    "typescript": "7.0.2"
+  }
+}
