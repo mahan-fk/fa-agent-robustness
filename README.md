@@ -2,7 +2,7 @@
 
 **What invisible Persian script variation does to LLM agents: measured token tax, eval damage, and a digit-safe normalizer.**
 
-Status: v0.1.0, pre-release, install from source — [GITHUB_REPOSITORY_URL]
+Status: v0.1.0, pre-release, install from source — https://github.com/mahan-fk/fa-agent-robustness
 
 ## Why this exists
 
@@ -65,7 +65,7 @@ Note what did **not** happen: the phone number and national ID kept their digits
 Install from source (Bun; the package is not on npm yet):
 
 ```bash
-git clone [GITHUB_REPOSITORY_URL]
+git clone https://github.com/mahan-fk/fa-agent-robustness
 cd fa-agent-robustness
 bun install --frozen-lockfile
 ```
@@ -336,7 +336,7 @@ Summarized here; the full list with reasoning is [LIMITATIONS.md](LIMITATIONS.md
 
 ## Contributing
 
-Bug reports and fixes welcome via issues and pull requests at [GITHUB_REPOSITORY_URL]. The bar for changes that touch measurements: run `bun run gate` and keep it green; do not edit `bench/results/results.json` by hand — regenerate it with `bun run bench`. New perturbations or evals must follow the null-results policy (a perturbation that never fires on a corpus yields `null` with a reason, never a vacuous 1.000).
+Bug reports and fixes welcome via issues and pull requests at https://github.com/mahan-fk/fa-agent-robustness. The bar for changes that touch measurements: run `bun run gate` and keep it green; do not edit `bench/results/results.json` by hand — regenerate it with `bun run bench`. New perturbations or evals must follow the null-results policy (a perturbation that never fires on a corpus yields `null` with a reason, never a vacuous 1.000).
 
 ## License
 
